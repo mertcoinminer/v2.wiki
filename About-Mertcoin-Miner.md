@@ -10,4 +10,3 @@ The mining is done by a cryptomining script from [CoinIMP](coinimp.com).
 * Click "_Stop Miner_" to stop mining.
 
 * Click "_Pay_" to withdraw your mining reward.
-> Note: You can withdraw your reward when it reaches 0.03 MINTME (The pay button will turn green).
