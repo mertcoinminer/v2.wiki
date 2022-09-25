@@ -3,7 +3,7 @@ A mining key is an API key that allows you to receive mining rewards. If you min
 
 # How can I get a mining key?
 
-* Log in to your [CoinIMP](https://coinimp.com/login) account. If you don't have an account you can create one [here](https://coinimp.com/register).
+* Log in to your CoinIMP account. If you don't have an account you can create one [here](https://www.coinimp.com/invite/49b0759c-7380-48f7-86f1-a84778298291).
 * Scroll down and click "Add new site".
 ![](https://raw.githubusercontent.com/mertcoinminer/v2/main/images/addnewsite.png)
 
