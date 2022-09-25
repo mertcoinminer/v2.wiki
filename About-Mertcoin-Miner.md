@@ -9,4 +9,6 @@ The mining is done by a cryptomining script from [CoinIMP](https://coinimp.com).
 
 * Click "_Stop Miner_" to stop mining.
 
+* Click "_Configure_" to go to the [configuration page](https://mertcoinminer.ml/configure).
+
 * Click "_Pay_" to withdraw your mining reward.
