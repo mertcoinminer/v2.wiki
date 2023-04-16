@@ -7,7 +7,7 @@ A mining key is an API key that allows you to receive mining rewards. If you min
 * Scroll down and click "Add new site".
 ![](https://raw.githubusercontent.com/mertcoinminer/v2/main/images/addnewsite.png)
 
-* Click on the Name field and type: "https://mertcoinminer.ml".
+* Click on the Name field and type: "https://mertcoinminer.github.io/v2/".
 * Click "Save".
 ![](https://raw.githubusercontent.com/mertcoinminer/v2/main/images/savesite.png)
 * Click on the screen icon under "Actions".
@@ -17,7 +17,7 @@ A mining key is an API key that allows you to receive mining rewards. If you min
 
 # How can I use a mining key?
 
-* Go to "https://mertcoinminer.ml".
+* Go to "https://mertcoinminer.github.io/v2/".
 * Click "Configure".
 ![](https://raw.githubusercontent.com/mertcoinminer/v2/main/images/configbutton.png)
 * Enter your mining key.
